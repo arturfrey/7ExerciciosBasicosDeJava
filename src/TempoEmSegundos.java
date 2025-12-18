@@ -2,13 +2,14 @@ import java.util.Scanner;
 
 public class TempoEmSegundos {
 
-    public static int tempoMinutos(int segundos){
-        return segundos / 60;
-    }
-
     public static int tempoEmHoras(int segundos){
         return segundos / 3600;
     }
+
+    public static int tempoMinutos(int segundos){
+        int minutos = (segundos % 3600) / 60; return minutos;
+    }
+
 
     public static void main(String[] args) {
 
